@@ -38,6 +38,6 @@ jobs:
           persist-credentials: false
 
       - name: Fuzz scanner
-        uses: tree-sitter/fuzz-action@6a1dcff00aefd038ba418bd63732a9add4901266 # v4
+        uses: tree-sitter/fuzz-action@2a1e132979dc646ca4ff86df13e96ff91fc9338b # v4
         with:
           directory: ${{ matrix.directory }}
